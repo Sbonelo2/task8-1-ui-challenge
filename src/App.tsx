@@ -1,9 +1,12 @@
 import "./App.css";
-
+import MainRect from "./components/MainRect";
+import Window from "./components/window";
 function App() {
   return (
     <>
-      <div className="board">board</div>
+      <Window /> 
+      
+      
     </>
   );
 }

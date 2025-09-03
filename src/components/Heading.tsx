@@ -2,8 +2,8 @@ import React from 'react'
 
 export default function Heading() {
   return (
-    <div>
-      
+    <div id="btn">Sign Up
+     
     </div>
   )
 }

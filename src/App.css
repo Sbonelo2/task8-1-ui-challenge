@@ -47,22 +47,55 @@
 }
 html,
 body,
-#root{
+#root {
   width: 100%;
   height: 100%;
 }
-body{
-   display: flex;
+body {
+  display: flex;
   align-items: center;
   justify-content: center;
 }
-#root {
- 
+
+/* }
+.board {
+  border: 1px solid black;
+  width: 120%;
+  height: 65vh;
+  background-color: rgb(241, 238, 238);
+}  */
+/* .res{
+   border: 1px solid black;
+   width: 100%;
+   height: 40vh;
+   background-color: rgb(91, 153, 153);
+}
+.raw{
+  border: 1px solid black;
+  height: 25vh;
   width: 60%;
-  height: 80%;
-  border: 1px dotted;
+  background-color: rgb(126, 187, 202);
   
 }
-.board{
-  border: 1px solid black;
-}
+.btn{
+  background-color: greenyellow;
+  
+}  */
+  #topic{
+    color: #3FA6A3;
+  }
+  #third{
+    color: #D3DF99;
+  }
+  #umbhalo{
+    color:#BDC1C7 ;
+  }
+  #Parah{
+    color:#D7F6F6 ;
+  }
+  #btn{
+    color: white;
+  }
+  #first{
+
+  }
