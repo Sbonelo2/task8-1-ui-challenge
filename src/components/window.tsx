@@ -5,7 +5,7 @@ export default function Window() {
   return (
       <div style={{
       // backgroundColor: "red",
-        border: "2px solid red",
+        // border: "2px solid red",
           width: "100%",
           height: "100%",
           padding: "7%",

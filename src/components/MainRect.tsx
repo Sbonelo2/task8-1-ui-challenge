@@ -7,7 +7,7 @@ export default function MainRect() {
   return (
     <div
       style={{
-        border: "2px solid black",
+        // border: "2px solid black",
         height: "100%",
         width: "100%",
         // borderRadius: "12px",

@@ -5,14 +5,14 @@ export default function Square() {
   return (
     <div
       style={{
-        border: "2px solid orange",
-        backgroundColor: "lightblue",
+        // border: "2px solid orange",
+        backgroundColor: "#3AB2B1",
         height: "100%",
         width: "100%",
       }}
     >
       <Para />
-     <Button />
+      <Button />
     </div>
   );
 }

@@ -5,14 +5,13 @@ export default function Rectangle() {
   return (
     <div
       style={{
-        border: "2px solid blue",
-        backgroundColor: "light white",
+        // border: "2px solid blue",
+        backgroundColor: "#FFFFFF",
         height: "50%",
         width: "100%",
       }}
     >
       <Paragraph />
-      
     </div>
   );
 }
