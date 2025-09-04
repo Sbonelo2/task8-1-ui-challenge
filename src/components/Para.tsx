@@ -6,7 +6,7 @@ export default function Para() {
       <h3>Monthly Subcription</h3>
       <div />
       <div id="first">
-        {/* <p1>$29</p1> <p1>per month </p1> */}
+        <p1>$29</p1> <p1>per month </p1>
       </div>
       <div id="second">
         <h3>

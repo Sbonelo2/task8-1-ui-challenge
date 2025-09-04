@@ -9,6 +9,9 @@ export default function Square() {
         backgroundColor: "#3AB2B1",
         height: "100%",
         width: "100%",
+        padding: "3%",
+        
+        // borderRadius: "12px",
       }}
     >
       <Para />

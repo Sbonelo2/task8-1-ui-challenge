@@ -8,6 +8,8 @@ export default function square2() {
           backgroundColor: "#53BDBD",
           height: "100%",
           width: "100%",
+          padding: "3%",
+          // borderRadius: "12px",
         }}
       >
         <Last />

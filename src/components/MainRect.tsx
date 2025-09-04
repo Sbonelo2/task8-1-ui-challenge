@@ -2,15 +2,17 @@ import React from 'react'
 import Rectangle from './Rectangle';
 import Square from './Square';
 import Squ from './Squ'
-import Button from './Button';
+// import Button from './Button';
 export default function MainRect() {
   return (
     <div
       style={{
         // border: "2px solid black",
-        height: "100%",
-        width: "100%",
-        // borderRadius: "12px",
+        height: "90%",
+        width: "70%",
+        borderRadius: "12px",
+        padding: "3%"
+      
       }}
     >
       <Rectangle />

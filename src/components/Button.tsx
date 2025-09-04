@@ -4,12 +4,15 @@ export default function Button() {
   return (
     <div
       style={{
-        border: "2px solid black",
+        border: "none",
         backgroundColor: "#BFE049",
-        height: "20%",
-        width: "50%",
-        borderRadius: "12px",
-        // padding: "5%",
+        // height: "20%",
+        // width: "50%",
+        borderRadius: "3px",
+        padding: "7%",
+        textAlign: "center",
+        marginTop: "10%"
+        
         // display: "flex",
         // justifyContent: "center",
       }}

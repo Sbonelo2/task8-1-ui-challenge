@@ -44,12 +44,17 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: system-ui;
 }
 html,
 body,
 #root {
   width: 100%;
   height: 100%;
+}
+html{
+  font-size: 75%;
+
 }
 body {
   display: flex;
@@ -83,16 +88,29 @@ body {
 }  */
   #topic{
     color: #3FA6A3;
+    font-size: 10%;
+    margin-top: 9%;
   }
   #third{
     color: #D3DF99;
+     font-size: 7%;
+     margin-top: 9%;
+     margin-top: 9%;
   }
   #umbhalo{
     color:#BDC1C7 ;
+     font-size: 7%;
+     margin-top: 5%;
   }
   #Parah{
     color:#D7F6F6 ;
+     font-size: 30%;
+     margin-top: 9%;
+     
   }
+#first{
+  margin-top: 20%;
+}
   #btn{
     color: white;
   }
@@ -101,4 +119,16 @@ body {
   }
   #los{
     color: white;
+     font-size: 60%;
+     margin-top: 15%;
   }
+  #btn{
+     font-size: 70%;
+     font-weight: 500;
+  }
+
+
+
+
+
+  
