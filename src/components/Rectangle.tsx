@@ -10,7 +10,6 @@ export default function Rectangle() {
         height: "50%",
         width: "100%",
         padding: "3%",
-        
         // borderRadius: "12px",
       }}
     >

@@ -9,10 +9,10 @@ export default function MainRect() {
       style={{
         // border: "2px solid black",
         height: "90%",
-        width: "70%",
+        width: "50%",
+        // borderRadius: "12px",
+        padding: "3%",
         borderRadius: "12px",
-        padding: "3%"
-      
       }}
     >
       <Rectangle />

@@ -9,14 +9,16 @@ export default function Button() {
         // height: "20%",
         // width: "50%",
         borderRadius: "3px",
-        padding: "7%",
+        padding: "3%",
         textAlign: "center",
-        marginTop: "10%"
-        
+        marginTop: "6%",
+
         // display: "flex",
         // justifyContent: "center",
       }}
+     
     >
+      
       <Heading />
     </div>
   );

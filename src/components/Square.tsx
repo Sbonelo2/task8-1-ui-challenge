@@ -1,6 +1,6 @@
-import React from 'react'
-import Button from './Button';
-import Para from './Para';
+import React from "react";
+import Button from "./Button";
+import Para from "./Para";
 export default function Square() {
   return (
     <div
@@ -10,7 +10,7 @@ export default function Square() {
         height: "100%",
         width: "100%",
         padding: "3%",
-        
+
         // borderRadius: "12px",
       }}
     >

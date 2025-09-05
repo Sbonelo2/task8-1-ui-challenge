@@ -1,45 +1,4 @@
-/* #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
-} */
 * {
   padding: 0;
   margin: 0;
@@ -62,73 +21,66 @@ body {
   justify-content: center;
 }
 
-/* }
-.board {
-  border: 1px solid black;
-  width: 120%;
-  height: 65vh;
-  background-color: rgb(241, 238, 238);
-}  */
-/* .res{
-   border: 1px solid black;
-   width: 100%;
-   height: 40vh;
-   background-color: rgb(91, 153, 153);
-}
-.raw{
-  border: 1px solid black;
-  height: 25vh;
-  width: 60%;
-  background-color: rgb(126, 187, 202);
-  
-}
-.btn{
-  background-color: greenyellow;
-  
-}  */
+
   #topic{
     color: #3FA6A3;
-    font-size: 10%;
-    margin-top: 9%;
+    font-size: 70%;
+    margin-top: 3%;
   }
   #third{
     color: #D3DF99;
-     font-size: 7%;
+     font-size: 30%;
      margin-top: 9%;
-     margin-top: 9%;
+     margin-top: 3%;
   }
   #umbhalo{
     color:#BDC1C7 ;
      font-size: 7%;
-     margin-top: 5%;
+     margin-top: 3%;
   }
   #Parah{
     color:#D7F6F6 ;
      font-size: 30%;
-     margin-top: 9%;
-     
+     margin-top: 3%;
+  }
+  #Big{
+    font-size: medium;
+    font-weight: 500;
+    
   }
 #first{
-  margin-top: 20%;
+  margin-top: 3%;
 }
-  #btn{
-    color: white;
-  }
+  
   #lastNumber{
     color: white;
   }
   #los{
-    color: white;
+    color: #90E5E6;
      font-size: 60%;
-     margin-top: 15%;
+     margin-top: 5%;
+    
   }
   #btn{
+    color: white;
      font-size: 70%;
      font-weight: 500;
+     
+    
+  }
+  #permonth{
+    color: #90E5E6;
+    
+  }
+  @media all and (max-width: 500px) {
+.MainRect{
+  display: flex;
+}
+    
+
   }
 
 
 
 
-
-  
+   

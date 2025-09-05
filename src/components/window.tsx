@@ -15,7 +15,7 @@ export default function Window() {
         justifyContent: "center",
       }}
     >
-      <MainRect />
+      <MainRect />  
     </div>
   );
 }
