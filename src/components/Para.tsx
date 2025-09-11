@@ -6,8 +6,8 @@ export default function Para() {
       <h3>Monthly Subcription</h3>
       <div />
       <div id="first">
-        <p1 id="Big"> $29</p1>
-        <ui id="permonth"> per month </ui>
+        <p id="Big"> $29</p>
+        <li id="permonth"> per month </li>
       </div>
       <div id="second">
         <h3>Full access for less than $1 a dy</h3>
