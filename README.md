@@ -1,4 +1,4 @@
-# Task 8.1 UI Challenge
+<img src="https://socialify.git.ci/Sbonelo2/task8-1-ui-challenge/image?language=1&owner=1&name=1&stargazers=1&theme=Light" alt="task8-1-ui-challenge" width="640" height="320" /># Task 8.1 UI Challenge
 
 A React TypeScript UI challenge project built with modern development tools and best practices.
 
