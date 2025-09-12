@@ -174,3 +174,4 @@ This project is private and not licensed for public distribution.
 ---
 
 Built with ⚡ Vite + ⚛️ React + 📘 TypeScript
+<img src="https://socialify.git.ci/Sbonelo2/task8-1-ui-challenge/image?language=1&owner=1&name=1&stargazers=1&theme=Light" alt="task8-1-ui-challenge" width="640" height="320" />
