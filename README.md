@@ -15,6 +15,9 @@ This project is a UI challenge implementation focusing on creating interactive c
 - **ESLint Integration** - Consistent code quality and formatting
 - **Hot Module Replacement** - Instant updates during development
 
+  ![desktop-preview](https://github.com/user-attachments/assets/c4612497-966f-46e8-8aee-aafb43568266)
+
+
 ## 🏗️ Project Structure
 
 ```
